@@ -1,0 +1,84 @@
+/* ================================
+   DATA RESUME - ALIF SUPANI
+================================ */
+
+// DATA PROFIL
+const profile = {
+  name: "Alif Supani",
+  title: "Staff Checker Gudang / Inventory Staff",
+  email: "email@contoh.com", // ganti nanti
+  phone: "+62-8xx-xxxx-xxxx", // ganti nanti
+  bio: `Staff operasional dengan pengalaman sebagai Checker Gudang,
+pengelolaan bahan baku produksi, serta administrasi dan manajemen toko.
+
+Terbiasa melakukan pengecekan barang, pencatatan stok, dan pembuatan laporan
+menggunakan Microsoft Excel dan Google Spreadsheet.
+
+Memiliki latar belakang pendidikan Teknik Elektronika yang mendukung
+ketelitian dalam pengecekan barang elektronik.`
+};
+
+// PENGALAMAN KERJA
+const experiences = [
+  {
+    role: "Checker Gudang",
+    company: "SiCepat Express Indonesia",
+    period: "2022 (9 Bulan)",
+    tasks: [
+      "Melakukan pengecekan barang masuk dan keluar",
+      "Mencocokkan fisik barang dengan data sistem",
+      "Menjaga kerapihan dan ketertiban area gudang"
+    ]
+  },
+  {
+    role: "Staff Produksi / Inventory Bahan Baku",
+    company: "PT Tripanca",
+    period: "2022 – 2023 (1 Tahun 6 Bulan)",
+    tasks: [
+      "Mengelola dan mengecek stok bahan baku produksi",
+      "Melakukan pencatatan inventory bahan baku",
+      "Berkoordinasi dengan tim produksi terkait kebutuhan material"
+    ]
+  },
+  {
+    role: "Admin Kasir & Kepala Toko",
+    company: "Puncak Gaming",
+    period: "2023 – Sekarang",
+    tasks: [
+      "Mengawasi operasional harian outlet",
+      "Mengelola stok dan inventaris unit",
+      "Membuat laporan penjualan dan stok",
+      "Mengatur jadwal karyawan dan pelayanan pelanggan"
+    ]
+  }
+];
+
+// PROYEK
+const projects = [
+  {
+    title: "Penyelenggaraan Turnamen PlayStation",
+    description: "Merencanakan dan menyelenggarakan turnamen PlayStation, mengatur jadwal peserta, serta memastikan kesiapan unit dan kelancaran operasional acara."
+  }
+];
+
+// KEAHLIAN
+const skills = [
+  "Elektronika Dasar",
+  "Microsoft Excel",
+  "Google Spreadsheet",
+  "Inventory Management",
+  "Stock Opname",
+  "Administrasi Gudang",
+  "Pengecekan Barang",
+  "Manajemen Operasional",
+  "Kerja Tim & Disiplin"
+];
+
+// PENDIDIKAN
+const education = [
+  {
+    school: "SMK 2 Mei Bandar Lampung",
+    major: "Teknik Elektronika",
+    level: "SMK"
+  }
+];
